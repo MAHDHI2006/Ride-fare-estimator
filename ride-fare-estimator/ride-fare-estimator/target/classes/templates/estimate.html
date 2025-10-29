@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Estimate Ride Fare</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+<div class="container">
+    <header><h1>Estimate Fare</h1>
+        <nav><a th:href="@{/home}">Home</a> | <a th:href="@{/history}">History</a></nav>
+    </header>
+
+    <main class="form-card">
+        <form th:action="@{/estimate}" method="post">
+            <label>Vehicle Type</label>
+            <select name="vehicleType" required>
+                <option value="sedan">Sedan</option>
+                <option value="suv">SUV</option>
+                <option value="bike">Bike</option>
+                <option value="auto">Auto</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label>Distance (km)</label>
+            <input type="number" step="0.1" name="distanceKm" required/>
+
+            <label>Duration (minutes)</label>
+            <input type="number" step="0.1" name="durationMin" required/>
+
+            <label>Surge Multiplier (optional)</label>
+            <input type="number" step="0.1" name="surge" value="1.0"/>
+
+            <button type="submit">Estimate</button>
+        </form>
+    </main>
+
+    <footer>Quick estimate with booking fee and optional surge.</footer>
+</div>
+</body>
+</html>

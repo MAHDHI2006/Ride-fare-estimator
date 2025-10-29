@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Ride History</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+<div class="container">
+    <header><h1>Ride History</h1><nav><a th:href="@{/home}">Home</a> | <a th:href="@{/estimate}">Estimate</a></nav></header>
+
+    <main>
+        <table class="history-table">
+            <thead><tr><th>ID</th><th>Vehicle</th><th>Distance (km)</th><th>Duration (min)</th><th>Fare</th><th>Created</th></tr></thead>
+            <tbody>
+            <tr th:each="r : ${rides}">
+                <td th:text="${r.id}"></td>
+                <td th:text="${r.vehicleType}"></td>
+                <td th:text="${r.distanceKm}"></td>
+                <td th:text="${r.durationMin}"></td>
+                <td>₹<span th:text="${r.totalFare}"></span></td>
+                <td th:text="${r.createdAt}"></td>
+            </tr>
+            </tbody>
+        </table>
+    </main>
+</div>
+</body>
+</html>

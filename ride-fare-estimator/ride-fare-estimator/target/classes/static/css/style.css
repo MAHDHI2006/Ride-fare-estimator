@@ -1,0 +1,32 @@
+
+/* Simple modern CSS for the project */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #f7f9fc, #eef3ff);
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+.container { max-width: 900px; margin: 32px auto; padding: 20px; background: white; border-radius: 12px; box-shadow: 0 6px 20px rgba(20,20,50,0.06); }
+
+header { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }
+header h1 { margin:0; font-size:22px; color:#0b3d91; }
+nav a { margin-left:12px; text-decoration:none; color:#0b3d91; font-weight:600; }
+
+.auth-container { width:360px; margin:60px auto; background:white; padding:20px; border-radius:10px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.auth-container h2 { margin-top:0; }
+.auth-container label { display:block; margin-top:12px; font-weight:600; }
+.auth-container input, select { width:100%; padding:8px 10px; margin-top:6px; border-radius:6px; border:1px solid #d6def7; }
+.auth-container button { margin-top:18px; width:100%; padding:10px; border-radius:8px; border:0; background:#0b3d91; color:white; font-weight:700; }
+
+.form-card { padding:18px; border-radius:8px; background: linear-gradient(180deg, #ffffff, #fbfdff); box-shadow: inset 0 1px 0 rgba(255,255,255,0.5); }
+.form-card label { display:block; margin-top:10px; font-weight:700; }
+.form-card input, .form-card select { width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #e6eefc; }
+
+.result-card { padding:18px; text-align:center; }
+.history-table { width:100%; border-collapse: collapse; }
+.history-table th, .history-table td { padding:8px 10px; border-bottom:1px solid #eef3ff; text-align:left; }
+.alert { background:#ffefef; color:#7b0000; padding:8px; border-radius:6px; }
+.success { background:#eefff2; color:#007a2f; padding:8px; border-radius:6px; }
+footer { margin-top:18px; color:#6b7280; font-size:13px; }

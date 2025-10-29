@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Ride Fare Estimator</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+<div class="auth-container">
+    <h2>Login</h2>
+    <div th:if="${error}" class="alert"> <p th:text="${error}"></p> </div>
+    <form th:action="@{/login}" method="post">
+        <label>Username</label>
+        <input type="text" name="username" required/>
+        <label>Password</label>
+        <input type="password" name="password" required/>
+        <button type="submit">Login</button>
+    </form>
+    <p>Don't have an account? <a th:href="@{/register}">Register</a></p>
+</div>
+</body>
+</html>

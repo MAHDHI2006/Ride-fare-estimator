@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Ride Fare Estimator - Home</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Ride Fare Estimator</h1>
+        <nav>
+            <a th:href="@{/home}">Home</a>
+            <a th:href="@{/estimate}">Estimate Fare</a>
+            <a th:href="@{/history}">History</a>
+            <span th:if="${username}">| Logged in as <strong th:text="${username}"></strong> <a th:href="@{/logout}">Logout</a></span>
+            <span th:if="${username} == null">| <a th:href="@{/login}">Login</a> | <a th:href="@{/register}">Register</a></span>
+        </nav>
+    </header>
+
+    <main>
+        <p>Estimate ride fares quickly for multiple vehicle types. Click <a th:href="@{/estimate}">Estimate Fare</a> to start.</p>
+    </main>
+
+
+</div>
+</body>
+</html>

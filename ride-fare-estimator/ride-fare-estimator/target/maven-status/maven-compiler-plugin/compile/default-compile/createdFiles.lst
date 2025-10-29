@@ -1,0 +1,7 @@
+com\example\ridefare\RideFareEstimatorApplication.class
+com\example\ridefare\controller\RideController.class
+com\example\ridefare\model\Ride.class
+com\example\ridefare\repository\UserRepository.class
+com\example\ridefare\repository\RideRepository.class
+com\example\ridefare\controller\AuthController.class
+com\example\ridefare\model\User.class

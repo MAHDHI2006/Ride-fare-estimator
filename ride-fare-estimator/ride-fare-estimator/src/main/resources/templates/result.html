@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Fare Result</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+</head>
+<body>
+<div class="container">
+    <header><h1>Fare Result</h1><nav><a th:href="@{/estimate}">Estimate again</a> | <a th:href="@{/history}">History</a></nav></header>
+
+    <main class="result-card">
+        <p>Vehicle: <strong th:text="${vehicleType}"></strong></p>
+        <p>Distance: <strong th:text="${distanceKm}"></strong> km</p>
+        <p>Duration: <strong th:text="${durationMin}"></strong> minutes</p>
+        <p>Surge: <strong th:text="${surge}"></strong>x</p>
+        <h2>Total Fare: ₹<span th:text="${total}"></span></h2>
+    </main>
+    <footer>Saved to history automatically.</footer>
+</div>
+</body>
+</html>
